@@ -66,23 +66,6 @@ The notebook will generate:
    - Topic modeling results
    - Gaming insights and recommendations
 
-File Structure
---------------
-Call_Of_duty_reviews/
-    call.ipynb                         
-    call_of_duty_reviews_50000.csv      -
-  
-Dependencies
-------------
-- pandas: Data manipulation and analysis
-- numpy: Numerical computing
-- matplotlib: Plotting and visualization
-- seaborn: Statistical data visualization
-- nltk: Natural language processing
-- wordcloud: Word cloud generation
-- vaderSentiment: Sentiment analysis
-- scikit-learn: Machine learning models
-
 Key Results
 -----------
 The analysis provides:
